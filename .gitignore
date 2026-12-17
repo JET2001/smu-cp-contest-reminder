@@ -1,0 +1,8 @@
+uv*
+.github/modernize*
+.venv
+.env
+*.egg-info
+credentials.json
+token.json
+reference
