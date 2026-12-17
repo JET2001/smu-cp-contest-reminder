@@ -1,9 +1,8 @@
 [project]
-dynamic = ["version"]
+version = "0.1.0"
 name = "SMU-CP-Contest-Reminder"
 requires-python = ">=3.12"
 dependencies = [
-    "Flask",
     "requests",
     "google-api-python-client",
     "google-auth-httplib2",
@@ -11,3 +10,6 @@ dependencies = [
     "python-dotenv",
     "tzdata"
 ]
+
+[tool.uv]
+package = false

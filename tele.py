@@ -1,3 +1,4 @@
+import os
 from typing import List
 
 import requests
@@ -6,7 +7,7 @@ from utils import Contest, build_telegram_api_string, get_datetime_range
 from html import escape
 import json
 
-config = dotenv_values(".env")
+config = {**dotenv_values(".env"), **os.environ}
 
 def tele_time(dt, fmt='t'):
     assert dt.utcoffset() is not None, "Expected timezone-aware datetime"

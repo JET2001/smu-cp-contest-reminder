@@ -10,7 +10,7 @@ import requests, os
 
 from dotenv import dotenv_values
 from datetime import datetime
-config = dotenv_values(".env")
+config = {**dotenv_values(".env"), **os.environ}
 
 def get_codeforces_events() -> List[Contest]:
     global config
