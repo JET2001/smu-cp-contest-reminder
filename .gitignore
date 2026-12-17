@@ -6,3 +6,4 @@ uv*
 credentials.json
 token.json
 reference
+__pycache__
