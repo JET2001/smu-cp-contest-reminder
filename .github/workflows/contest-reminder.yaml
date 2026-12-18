@@ -2,7 +2,7 @@ name: Send Daily Contest Reminder
 
 on:
     schedule:
-        - cron: "46 6 * * *"
+        - cron: "46 1 * * *"
     push:
         branches: [main]
 jobs:
